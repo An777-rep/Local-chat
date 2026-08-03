@@ -1,0 +1,6 @@
+{
+  "name": "LAN Drop",
+  "description": "Local network messaging and file sharing app with embedded Ktor server, Room database, and Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
